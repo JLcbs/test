@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>俄罗斯方块</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="main-title">轩的跨界Playbook</div>
+            <h1>俄罗斯方块</h1>
+        </div>
+        
+        <div class="game-content">
+            <div class="game-board">
+                <canvas id="gameCanvas" width="300" height="600"></canvas>
+                <div class="game-over" id="gameOver">
+                    <h2>游戏结束</h2>
+                    <p>得分: <span id="finalScore">0</span></p>
+                    <button id="restartBtn">重新开始</button>
+                </div>
+            </div>
+            
+            <div class="game-info">
+                <div class="score-panel">
+                    <div class="score-item">
+                        <label>当前得分:</label>
+                        <span id="currentScore">0</span>
+                    </div>
+                    <div class="score-item">
+                        <label>最高分:</label>
+                        <span id="highScore">0</span>
+                    </div>
+                    <div class="score-item">
+                        <label>等级:</label>
+                        <span id="level">1</span>
+                    </div>
+                    <div class="score-item">
+                        <label>消除行数:</label>
+                        <span id="lines">0</span>
+                    </div>
+                </div>
+                
+                <div class="next-piece">
+                    <h3>下一个方块:</h3>
+                    <canvas id="nextCanvas" width="120" height="120"></canvas>
+                </div>
+                
+                <div class="controls">
+                    <button id="startBtn">开始游戏</button>
+                    <button id="pauseBtn">暂停</button>
+                </div>
+                
+                <div class="instructions">
+                    <h3>游戏说明:</h3>
+                    <ul>
+                        <li><strong>A/D 或 ←/→:</strong> 左右移动</li>
+                        <li><strong>S 或 ↓:</strong> 快速下降</li>
+                        <li><strong>W 或 ↑:</strong> 旋转方块</li>
+                        <li><strong>空格:</strong> 瞬间下降</li>
+                        <li><strong>P:</strong> 暂停/继续</li>
+                    </ul>
+                    <p><strong>游戏目标:</strong> 通过移动和旋转下落的方块，填满整行来消除方块，获得更高分数！</p>
+                    <p><strong>计分规则:</strong></p>
+                    <ul>
+                        <li>消除1行: 100分</li>
+                        <li>消除2行: 300分</li>
+                        <li>消除3行: 500分</li>
+                        <li>消除4行: 800分</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> 
